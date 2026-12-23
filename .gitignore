@@ -1,0 +1,8 @@
+# Alleen de website hoort in deze openbare repo, al het andere wordt geweigerd
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!bar/
+!bar/index.html
